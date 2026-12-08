@@ -19,8 +19,6 @@ This project analyzes the F75 formula dataset using R. The project is organized 
 
 - `data/raw/`: Original input dataset.
 
-- `data/processed/`: Processed datasets, if applicable.
-
 - `output/figures/`: Generated figures and saved figure objects.
 
 - `output/tables/`: Generated tables and saved table objects.
